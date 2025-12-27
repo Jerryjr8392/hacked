@@ -1,0 +1,8 @@
+10/26/2025 10:54:25 PM
+
+The underlying connection was closed: An unexpected error occurred on a send.
+   at System.Net.WebClient.DownloadDataInternal(Uri address, WebRequest& request)
+   at System.Net.WebClient.DownloadString(Uri address)
+   at System.Net.WebClient.DownloadString(String address)
+   at ns12.Class21.smethod_225(Class13 class13_0)
+   at ns12.Class21.smethod_145(Class13 class13_0)
